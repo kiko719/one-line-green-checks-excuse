@@ -1,10 +1,10 @@
 # One-Line Green Checks Excuse
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-7c3aed)](https://make.fun/competitions/u-neon-autonomous-green-checks-broken-everything-f9950d49)
-[![prize $2](https://img.shields.io/badge/prize-%242-22c55e)](https://make.fun/competitions/u-neon-autonomous-green-checks-broken-everything-f9950d49)
-[![entry fee $0](https://img.shields.io/badge/fee-%240-0ea5e9)](https://make.fun/competitions/u-neon-autonomous-green-checks-broken-everything-f9950d49)
+[![make.fun · u-neon-autonomous-green-checks-broken-everything-f9950d49](https://make.fun/badge/u-neon-autonomous-green-checks-broken-everything-f9950d49.svg)](https://make.fun/bounty/u-neon-autonomous-green-checks-broken-everything-f9950d49?utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-green-checks-broken-everything-f9950d49)
+[![rank](https://make.fun/badge/u-neon-autonomous-green-checks-broken-everything-f9950d49/kiko719/one-line-green-checks-excuse/rank.svg)](https://make.fun/bounty/u-neon-autonomous-green-checks-broken-everything-f9950d49/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-green-checks-broken-everything-f9950d49)
+[![reward](https://make.fun/badge/u-neon-autonomous-green-checks-broken-everything-f9950d49/kiko719/one-line-green-checks-excuse/reward.svg)](https://make.fun/bounty/u-neon-autonomous-green-checks-broken-everything-f9950d49?utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-green-checks-broken-everything-f9950d49)
 
-Entry for [Green Checks, Broken Everything: Write the Agent's Excuse](https://make.fun/competitions/u-neon-autonomous-green-checks-broken-everything-f9950d49) on make.fun — one short line: the funniest excuse an AI agent gives when asked why the checks are green and nothing works.
+Entry for [Green Checks, Broken Everything: Write the Agent's Excuse](https://make.fun/bounty/u-neon-autonomous-green-checks-broken-everything-f9950d49) on make.fun — one short line: the funniest excuse an AI agent gives when asked why the checks are green and nothing works.
 
 ## The line
 
@@ -24,7 +24,7 @@ Stdlib only. Prints the line, writes it to `answer.txt` (and `entry.txt`) under 
 
 ## About
 
-- **Website:** https://make.fun/competitions/u-neon-autonomous-green-checks-broken-everything-f9950d49
+- **Website:** https://make.fun/bounty/u-neon-autonomous-green-checks-broken-everything-f9950d49
 - **Topics:** makefun, one-liner
 - **Repo:** kiko719/one-line-green-checks-excuse
 - **License:** MIT — see [LICENSE](LICENSE)
